@@ -1,0 +1,15 @@
+[requires]
+python_version = "3.10"
+
+[packages]
+streamlit = "*"
+langchain = "*"
+langchain-community = "*"
+langchain-core = "*"
+langchain-huggingface = "*"
+faiss-cpu = "*"
+python-dotenv = "*"
+sentence-transformers = "*"
+transformers = "*"
+PyPDF2 = "*"
+pypdf = "*"  # Required for some versions of langchain PDF loaders
